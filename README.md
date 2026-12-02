@@ -1,3 +1,10 @@
+<p align="center">
+    <img src="assets/logo.svg" height="160">
+</p>
+
+<h1 align="center">Github Random Dev Quote Api</h1>
+
+
 # 🎨 Random Dev Quote API (`random-dev-quote-api`)
 
 A lightweight, serverless **Dynamic Developer Quote Card & API** designed for GitHub Profile `README.md` files, portfolios, and websites.
