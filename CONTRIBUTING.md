@@ -19,14 +19,12 @@ Please review the project structure below, so you know where everything lives be
 1. First up, you need to fork (make a copy of) this repository to your GitHub account.
 
 2. Clone (download) your fork to your local machine (choose **HTTPS** or **SSH**):
-
+ - Using HTTPS To git clone (replace <your-username><your-repository-name> with your GitHub username & GitHub Repository name)
    ```bash
-   # Using HTTPS To git clone (replace <your-username><your-repository-name> with your GitHub username & GitHub Repository name)
    https://github.com/your-username/your-repository-name.git
    ```
-   
+ - Or using SSH To git clone (replace <your-username><your-repository-name> with your GitHub username & GitHub Repository name)
    ```bash
-   # Or using SSH To git clone (replace <your-username><your-repository-name> with your GitHub username & GitHub Repository name)
    it@github.com:your-username/your-repository-name.git
    ```
 
