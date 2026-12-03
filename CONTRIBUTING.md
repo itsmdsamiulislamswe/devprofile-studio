@@ -14,30 +14,23 @@ Our goal is to **keep it simple, fast, and lightweight**. Unlike complex APIs, *
 
 Please review the project structure below so you know where everything lives before making changes.
 
-## How to Contrimute (Code & Features)
-
-1. To get started, create your own copy of this repository by forking it to your personal GitHub account.
-
-2. Clone (download) your fork to your computer
-
-3. Configure your upstream remote so you can easily keep your local copy up to date with the latest changes from the main repository.
-
-   - `git remote add upstream https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api`
-   - `git pull upstream main`
-   - Running these two commands will pull the latest updates from the parent repository and bring your fork in sync.
-
-4. Create a branch `git checkout -b name`.
-
-
-
-
+## How to Contrimute
 
 1. First up, you need to fork (make a copy of) this repository to your GitHub account.
 
-2. Clone (download) your fork to your local machine:
+2. Clone (download) your fork to your local machine (choose **HTTPS** or **SSH**):
 
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/github-random-dev-quote-api
+   # Using HTTPS
+   git clone [https://github.com/](https://github.com/)<your-username>/github-random-dev-quote-api.git
+
+   # Or using SSH
+   git clone git@github.com:<your-username>/github-random-dev-quote-api.git
+   ```
+
+   Then move into the project directory:
+
+   ```bash
    cd github-random-dev-quote-api
    ```
 
@@ -79,7 +72,7 @@ Please review the project structure below so you know where everything lives bef
    ```bash
    git pull upstream main
    ```
-9. If you see an error like:
+8. If you see an error like:
 
    ```text
    error: Your local changes to the following files would be overwritten by merge. Please commit your changes or stash them before you merge.
@@ -94,13 +87,13 @@ Please review the project structure below so you know where everything lives bef
    ```
 
    For more info on this, visit the official [Git Stash Documentation](https://git-scm.com/docs/git-stash).
-10. **Commit and push** your branch to your fork:
+9. **Commit and push** your branch to your fork:
    ```bash
    git add .
    git commit -m "feat: add new developer quotes"
    git push origin feat/your-feature-name
    ```
-11. **Open a Pull Request** against the `main` branch. Every PR automatically triggers a **Vercel Preview Deployment**, allowing maintainers to test your live SVG endpoint and UI changes directly in the browser.
+10. **Open a Pull Request** against the `main` branch. Every PR automatically triggers a **Vercel Preview Deployment**, allowing maintainers to test your live SVG endpoint and UI changes directly in the browser.
 
 ---
 
