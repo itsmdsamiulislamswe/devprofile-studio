@@ -21,13 +21,13 @@ Please review the project structure below, so you know where everything lives be
 2. Clone (download) your fork to your local machine (choose **HTTPS** or **SSH**):
 
    ```bash
-   # Using HTTPS
-   git clone https://github.com/](https://github.com/)itsmdsamiulislamswe/github-random-dev-quote-api.git
+   # Using HTTPS To git clone (replace <your-username><your-repository-name> with your GitHub username & GitHub Repository name)
+   https://github.com/<your-username>/<your-repository-name>.git
    ```
    
    ```bash
-   # Or using SSH
-   git clone git@github.com:itsmdsamiulislamswe/github-random-dev-quote-api.git
+   # Or using SSH To git clone (replace <your-username><your-repository-name> with your GitHub username & GitHub Repository name)
+   it@github.com:<your-username>/<your-repository-name>.git
    ```
 
 3. Set your upstream remote so you can sync your local clone with the original repository (to get the latest updates):
