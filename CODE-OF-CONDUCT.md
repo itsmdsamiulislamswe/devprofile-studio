@@ -34,7 +34,7 @@ This Code of Conduct applies both within project spaces (such as **** GitHub Iss
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting the project maintainer at **<your-email@example.com>**[cite: 6, 8]. All complaints will be reviewed and investigated and will result in a response that is deemed necessary and appropriate to the circumstances[cite: 6, 8]. The project team is obligated to maintain confidentiality with regard to the reporter of an incident[cite: 6, 8]. Further details of specific enforcement policies may be posted separately[cite: 6, 8].
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting the project maintainer at **<oss.mdsamiul@gmail.com>**[cite: 6, 8]. All complaints will be reviewed and investigated and will result in a response that is deemed necessary and appropriate to the circumstances[cite: 6, 8]. The project team is obligated to maintain confidentiality with regard to the reporter of an incident[cite: 6, 8]. Further details of specific enforcement policies may be posted separately[cite: 6, 8].
 
 Project maintainers who do not follow or enforce the Code of Conduct in good faith may face temporary or permanent repercussions as determined by other members of the project's leadership[cite: 6, 8].
 
