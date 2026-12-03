@@ -1,16 +1,18 @@
 # Contrimuting to GitHub Random Dev Quote Api
 
-We appreciate every idea you bring! We want getting involved in this repository to be smooth and transparent, whether it's:
+We love your input! We want to make contributing to **GitHub Random Dev Quote Api** as easy, welcoming, and transparent as possible—whether it's:
 
-- Reporting a bug
-- Discussing the current state of the code
-- Submitting a fix
-- Proposing new features
-- Becoming a maintainer
+- Adding a new inspiring, humorous, or classic developer quote
+- Reporting a bug or SVG rendering issue
+- Proposing new color themes or UI improvements on the customizer site
+- Submitting a code fix
+- Improving documentation
 
 ## Before you contribute
 
-Our aim is to keep it simple for the developers to contribute to this project. See the folder structure (with concise description)
+Our goal is to **keep it simple, fast, and lightweight**. Unlike complex APIs, **GitHub Random Dev Quote Api requires no GitHub API tokens, database keys, or `.env` configuration** to run locally.
+
+Please review the project structure below so you know where everything lives before making changes.
 
 ## How to Contrimute
 
@@ -23,5 +25,45 @@ Our aim is to keep it simple for the developers to contribute to this project. S
    - `git remote add upstream https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api`
    - `git pull upstream main`
    - Running these two commands will pull the latest updates from the parent repository and bring your fork in sync.
-   
+
 4. Create a branch `git checkout -b name`.
+
+### Folder Structure
+
+
+```
+
+github-random-dev-quote-api/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── add-quote.md               # Issue template for suggesting a new quote
+│   │   └── bug-report.md              # Issue template for reporting bugs
+│   ├── workflows/
+│   │   └── validate-quotes.yml        # CI check to validate quotes.json syntax on PRs
+│   └── PULL_REQUEST_TEMPLATE.md       # Pull request checklist
+├── api/
+│   └── quote.js                       # Vercel Serverless Function returning dynamic SVG cards
+├── data/
+│   └── quotes.json                    # Main database of developer quotes, authors & tags
+├── public/
+│   ├── assets/
+│   │   ├── logo.svg                   # DevQuote Pulse circular vector logo
+│   │   └── favicon.ico                # Browser tab icon
+├── scripts/
+│   └── validate-quotes.js             # Script to check quotes.json formatting & duplicates
+├── utils/
+│   ├── themes.js                      # Preset color themes (e.g., dark, pulse, dracula)
+│   ├── textWrapper.js                 # Line-wrapping helper for long quotes inside SVG
+│   └── svgRenderer.js                 # Core SVG quote card template generator
+├── .gitignore                         # Ignored files (node_modules, .vercel, etc.)
+├── .prettierrc.json                   # Code formatting rules
+├── CONTRIBUTING.md                    # Contribution guidelines
+├── LICENSE                            # MIT License
+├── index.html                         # Landing page & live hex/theme customizer
+├── styles.css                         # Dark theme (#0d1117) & emerald/cyan accent styles
+├── script.js                          ## Live preview updater & Markdown/HTML copy logic
+├── package.json                       # Project dependencies & scripts
+├── README.md                          # Main documentation & usage examples
+└── vercel.json                        # Vercel routing & cache header configuration
+
+```
