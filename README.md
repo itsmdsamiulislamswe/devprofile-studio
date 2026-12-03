@@ -48,12 +48,11 @@ Contributions are warmly welcome! Whether you want to add new developer quotes, 
 5. **Push** to your branch (`git push origin feature/your-feature-name`) and open a **Pull Request**. -->
 
 
-<p align="center">
-    <h3>Made with JavaScript
-        <img
-            src="./assets/javascript-icon.svg"
-            alt="TypeScript"
-            width="25"
-            style="vertical-align: middle;">
-    </h3>
-</p>
+
+<h3 align="center">Made with JavaScript
+    <img
+        src="./assets/javascript-icon.svg"
+        alt="TypeScript"
+        width="25"
+        style="vertical-align: middle;">
+</h3>
