@@ -23,7 +23,9 @@ Please review the project structure below so you know where everything lives bef
    ```bash
    # Using HTTPS
    git clone https://github.com/](https://github.com/)itsmdsamiulislamswe/github-random-dev-quote-api.git
-
+   ```
+   
+   ```bash
    # Or using SSH
    git clone git@github.com:itsmdsamiulislamswe/github-random-dev-quote-api.git
    ```
