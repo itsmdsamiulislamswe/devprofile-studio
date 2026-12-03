@@ -49,10 +49,10 @@ Contributions are warmly welcome! Whether you want to add new developer quotes, 
 
 
 
-<h3 align="center">Made with JavaScript
+<h2 align="center">Made with JavaScript
     <img
         src="./assets/javascript-icon.svg"
         alt="TypeScript"
         width="25"
         style="vertical-align: middle;">
-</h3>
+</h2>
