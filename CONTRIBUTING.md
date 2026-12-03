@@ -136,16 +136,6 @@ Please review the project structure below so you know where everything lives bef
 
 ```
 
-
-
-
-
-
-
-
-
-
-
 ## Reporting Bugs
 
 We use [GitHub Issues](../../issues) to track bugs and feature requests. Great bug reports include:
