@@ -1,11 +1,144 @@
-<p align="center">
-    <img src="assets/logo.svg" height="160">
-</p>
+<div align="center">
+  <img src="./assets/logo.svg" alt="Github Random Dev Quote Api logo" width="110" height="110" />
+  <h1>Github Random Dev Quote Api</h1>
+  <p>A dynamically generated SVG developer quote card API for your GitHub Profile README.</p>
 
-<h1 align="center">Github Random Dev Quote Api</h1>
+  <!-- <p>
+    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api/stargazers">
+      <img src="https://img.shields.io/github/stars/itsmdsamiulislamswe/github-random-dev-quote-api?style=flat-square&color=22c55e" alt="GitHub Stars" />
+    </a>
+    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api/network/members">
+      <img src="https://img.shields.io/github/forks/itsmdsamiulislamswe/github-random-dev-quote-api?style=flat-square&color=3b82f6" alt="GitHub Forks" />
+    </a>
+    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api/issues">
+      <img src="https://img.shields.io/github/issues/itsmdsamiulislamswe/github-random-dev-quote-api?style=flat-square&color=22c55e" alt="GitHub Issues" />
+    </a>
+    <a href="./LICENSE">
+      <img src="https://img.shields.io/github/license/itsmdsamiulislamswe/github-random-dev-quote-api?style=flat-square&color=3b82f6" alt="License" />
+    </a>
+  </p> -->
+</div>
+
+---
 
 
-# 🎨 Random Dev Quote API (`random-dev-quote-api`)
+
+
+---
+
+## Contributing
+
+Please review our [contributing guidelines](./CONTRIBUTING.md) for details on reporting issues, code style standards, local development setup, and submitting pull requests.
+
+---
+
+## Maintainer & Core Team 💻
+
+<table>
+    <tr>
+        <td align="center">
+            <a href="https://github.com/itsmdsamiulislamswe/">
+                <img src="https://avatars.githubusercontent.com/u/301825620?v=4&size=64" alt="Contributer-Image">
+                <br>
+                <sub><b>MD Samiul Islam</b></sub>
+            </a>
+            <br>
+            <a href="#Project Management" title="">📋</a>
+            <a href="#Ideas & Planning" title="">💡</a>
+            <a href="#Documentation" title="">📝</a>
+            <a href="#Testing & Deployment" title="">🚀</a>
+            <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api/commits/main/?author=itsmdsamiulislamswe" title="">💻</a>
+            <a href="#Code Review & PR Merging" title="">🔀</a>
+        </td>
+    </tr>
+</table>
+
+
+
+
+
+---
+
+**Maintainer:** [MD Samiul Islam](https://github.com/itsmdsamiulislamswe)
+
+Thanks to everyone who contributes quotes, themes, and improvements to **Github Random Dev Quote Api**!
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h3 align="center">Made with JavaScript
+    <img
+        src="./assets/javascript-icon.svg"
+        alt="TypeScript"
+        width="25"
+        style="vertical-align: middle;">
+</h3>
+
+
+<!-- # 🎨 Random Dev Quote API (`random-dev-quote-api`)
 
 A lightweight, serverless **Dynamic Developer Quote Card & API** designed for GitHub Profile `README.md` files, portfolios, and websites.
 
@@ -28,7 +161,7 @@ Every time a user visits or refreshes a profile or webpage where this card is em
 2. When someone opens or refreshes that GitHub profile, GitHub requests the SVG from the API endpoint.
 3. The server picks a random quote, applies the custom hex colors passed in the URL parameters, and returns a dynamically rendered SVG card.
 
----
+--- -->
 
 <!-- ## 🤝 Contributing
 
@@ -49,10 +182,10 @@ Contributions are warmly welcome! Whether you want to add new developer quotes, 
 
 
 
-<h3 align="center">Made with JavaScript
+<!-- <h3 align="center">Made with JavaScript
     <img
         src="./assets/javascript-icon.svg"
         alt="TypeScript"
         width="25"
         style="vertical-align: middle;">
-</h3>
+</h3> -->
