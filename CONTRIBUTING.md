@@ -25,7 +25,7 @@ Please review the project structure below, so you know where everything lives be
    ```
  - Or using SSH To git clone (replace <your-username><your-repository-name> with your GitHub username & GitHub Repository name)
    ```bash
-   it@github.com:your-username/your-repository-name.git
+   git@github.com:your-username/your-repository-name.git
    ```
 
 3. Set your upstream remote so you can sync your local clone with the original repository (to get the latest updates):
