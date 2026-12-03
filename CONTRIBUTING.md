@@ -1,4 +1,4 @@
-# Contrimuting to GitHub Random Dev Quote Api
+# Contributing to GitHub Random Dev Quote Api
 
 We love your input! We want to make contributing to **GitHub Random Dev Quote Api** as easy, welcoming, and transparent as possible—whether it's:
 
@@ -12,9 +12,9 @@ We love your input! We want to make contributing to **GitHub Random Dev Quote Ap
 
 Our goal is to **keep it simple, fast, and lightweight**. Unlike complex APIs, **GitHub Random Dev Quote Api requires no GitHub API tokens, database keys, or `.env` configuration** to run locally.
 
-Please review the project structure below so you know where everything lives before making changes.
+Please review the project structure below, so you know where everything lives before making changes.
 
-## How to Contrimute
+## How to Contribute
 
 1. First up, you need to fork (make a copy of) this repository to your GitHub account.
 
