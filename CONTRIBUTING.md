@@ -61,9 +61,28 @@ github-random-dev-quote-api/
 ├── LICENSE                            # MIT License
 ├── index.html                         # Landing page & live hex/theme customizer
 ├── styles.css                         # Dark theme (#0d1117) & emerald/cyan accent styles
-├── script.js                          ## Live preview updater & Markdown/HTML copy logic
+├── script.js                          # Live preview updater & Markdown/HTML copy logic
 ├── package.json                       # Project dependencies & scripts
 ├── README.md                          # Main documentation & usage examples
 └── vercel.json                        # Vercel routing & cache header configuration
 
 ```
+
+
+
+
+
+
+
+---
+
+## Coding Style
+
+- Write clean, modern **JavaScript (ES6+)**—keep the project dependency-light for fast Vercel cold starts.
+- Follow the formatting rules defined in `.prettierrc.json`.
+- Avoid major architectural changes unless discussed first in an issue.
+
+---
+## License
+
+By contributing to **GitHub Random Dev Quote Api**, you agree that your contributions will be licensed under the project's [MIT License](./LICENSE).
