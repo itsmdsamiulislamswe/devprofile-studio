@@ -30,7 +30,7 @@ Every time a user visits or refreshes a profile or webpage where this card is em
 
 ---
 
-## 🤝 Contributing
+<!-- ## 🤝 Contributing
 
 Contributions are warmly welcome! Whether you want to add new developer quotes, design new card layouts, improve caching headers, or optimize SVG text wrapping, your help makes this project better for everyone.
 
@@ -45,4 +45,4 @@ Contributions are warmly welcome! Whether you want to add new developer quotes, 
 2. Create a new branch (`git checkout -b feature/your-feature-name`).
 3. Make your changes and test locally.
 4. **Commit** your changes (`git commit -m "feat: add new developer quotes"`).
-5. **Push** to your branch (`git push origin feature/your-feature-name`) and open a **Pull Request**.
+5. **Push** to your branch (`git push origin feature/your-feature-name`) and open a **Pull Request**. -->
