@@ -120,6 +120,7 @@ Please review the project structure below so you know where everything lives bef
 ├── .gitignore                         # Ignored files (node_modules, .vercel, etc.)
 ├── .prettierrc.json                   # Code formatting rules
 ├── CONTRIBUTING.md                    # Contribution guidelines
+├── CODE-OF-CONDUCT.md                 # Rules, Policies, and Crisis-Related Guidelines
 ├── LICENSE                            # MIT License
 ├── index.html                         # Landing page & live hex/theme customizer
 ├── styles.css                         # Dark theme (#0d1117) & emerald/cyan accent styles
