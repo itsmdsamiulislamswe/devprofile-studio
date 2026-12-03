@@ -22,16 +22,10 @@ Please review the project structure below so you know where everything lives bef
 
    ```bash
    # Using HTTPS
-   git clone [https://github.com/](https://github.com/)<your-username>/github-random-dev-quote-api.git
+   git clone https://github.com/](https://github.com/)itsmdsamiulislamswe/github-random-dev-quote-api.git
 
    # Or using SSH
-   git clone git@github.com:<your-username>/github-random-dev-quote-api.git
-   ```
-
-   Then move into the project directory:
-
-   ```bash
-   cd github-random-dev-quote-api
+   git clone git@github.com:itsmdsamiulislamswe/github-random-dev-quote-api.git
    ```
 
 3. Set your upstream remote so you can sync your local clone with the original repository (to get the latest updates):
