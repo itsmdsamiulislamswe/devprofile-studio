@@ -52,7 +52,7 @@ Contributions are warmly welcome! Whether you want to add new developer quotes, 
 <h2 align="center">Made with JavaScript
     <img
         src="./assets/javascript-icon.svg"
-        alt="TypeScript"
+        alt="JavaScript"
         width="25"
         style="vertical-align: middle;">
 </h2>
