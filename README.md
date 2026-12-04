@@ -21,7 +21,10 @@
 
 ---
 
+<h2>Table of Contents 📑</h2>
 
+
+---
 
 
 ---
@@ -73,7 +76,7 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
 
 <h2>Inspiration & Credits 💡</h2>
 
-- **Documentation & Layout Inspiration:** Inspired by the clear section structure and customization guide style of [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph), adapted and customized for **Github Random Dev Quote Api**.
+- **Documentation & Layout Inspiration:** Inspired by the clear section structure and customization guide style of [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph), adapted and customized for **GitHub Random Dev Quote Api**.
 
 ---
 
