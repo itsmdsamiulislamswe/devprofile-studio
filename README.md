@@ -109,7 +109,7 @@ Thanks to everyone who contributes quotes, themes, and improvements to **GitHub 
 
 ## Star History ⭐
 
-
+<img alt="chart" src="https://shieldcn.dev/chart/github/stars/itsmdsamiulislamswe/Github%20Random%20Dev%20Quote%20Api.svg?theme=cyan&bg=transparent&border=false&logo=false&width=1000&height=500&title=Github+Random+Dev+Quote+Api">
 
 ---
 
