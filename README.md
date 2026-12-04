@@ -23,6 +23,13 @@
 
 <h2>Table of Contents 📑</h2>
 
+- [Table of Contents](#table-of-contents)
+- [Contributing]()
+- [Maintainer & Core Team]()
+- [All Contributors]()
+- [Inspiration & Credits]()
+- [Star History]()
+    - [Made with JavaScript]()
 
 ---
 
@@ -59,7 +66,7 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
 
 
 
-<!-- <h2>All Contributors 🧑‍💻</h2> -->
+<h2>All Contributors 🧑‍💻</h2>
 
 
 
@@ -67,7 +74,7 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
 
 
 
-<!-- Thanks to everyone who contributes quotes, themes, and improvements to **GitHub Random Dev Quote Api**! -->
+Thanks to everyone who contributes quotes, themes, and improvements to **GitHub Random Dev Quote Api**!
 
 ---
 
