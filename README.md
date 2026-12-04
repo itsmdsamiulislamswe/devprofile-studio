@@ -24,6 +24,10 @@
 ## Table of Contents 📑
 
 - [Table of Contents](#table-of-contents-)
+- [How to Use](#how-to-use-)
+- [Use Themes](#use-themes-)
+- [Customization](#customization-)
+- [Deploy on your own Vercel instance](deploy-on-your-own-vercel-instance-)
 - [Contributing](#contributing-)
 - [Maintainer & Core Team](#maintainer--core-team-)
 - [All Contributors](#all-contributors-)
@@ -33,6 +37,23 @@
 
 ---
 
+## How To Use ▶️
+
+---
+
+## Use Themes 🌗
+
+---
+
+## Customization ⚙️
+
+---
+
+## Deploy on your own Vercel instance ▲
+
+<details>
+<summary><b>Follow this step-by-step guide to deploy the project using the Vercel web dashboard.</b></summary>
+</details>
 
 ---
 ## Contributing 🤝
