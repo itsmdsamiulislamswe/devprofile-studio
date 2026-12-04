@@ -24,12 +24,12 @@
 <h2>Table of Contents 📑</h2>
 
 - [Table of Contents](#table-of-contents)
-- [Contributing]()
-- [Maintainer & Core Team]()
-- [All Contributors]()
-- [Inspiration & Credits]()
-- [Star History]()
-    - [Made with JavaScript]()
+- [Contributing](#)
+- [Maintainer & Core Team](#)
+- [All Contributors](#)
+- [Inspiration & Credits](#)
+- [Star History](#)
+    - [Made with JavaScript](#made-with-javascript)
 
 ---
 
