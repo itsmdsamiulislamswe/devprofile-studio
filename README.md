@@ -114,11 +114,3 @@ Thanks to everyone who contributes quotes, themes, and improvements to **GitHub 
 ---
 
 ### Made with JavaScript <img src="./assets/javascript-icon.svg" width="30" alt="JavaScript">
-
-<!-- <h3 align="center">Made with JavaScript
-    <img
-        src="./assets/javascript-icon.svg"
-        alt="TypeScript"
-        width="30"
-        style="vertical-align: middle;">
-</h3> -->
