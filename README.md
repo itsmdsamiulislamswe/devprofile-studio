@@ -43,12 +43,12 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
                 <sub><b>MD Samiul Islam</b></sub>
             </a>
             <br>
-            <a href="#Project Management" title="">📋</a>
-            <a href="#Ideas & Planning" title="">💡</a>
-            <a href="#Documentation" title="">📝</a>
-            <a href="#Testing & Deployment" title="">🚀</a>
-            <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api/commits/main/?author=itsmdsamiulislamswe" title="">💻</a>
-            <a href="#Code Review & PR Merging" title="">🔀</a>
+            <a href="#Project Management" title="Project Management">📋</a>
+            <a href="#Ideas & Planning" title="Ideas & Planning">💡</a>
+            <a href="#Documentation" title="Documentation">📝</a>
+            <a href="#Testing & Deployment" title="Testing & Deployment">🚀</a>
+            <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api/commits/main/?author=itsmdsamiulislamswe" title="Coding">💻</a>
+            <!-- <a href="#Code Review & PR Merging" title="Code Review & PR Merging">🔀</a> -->
         </td>
     </tr>
 </table>
