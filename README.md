@@ -29,7 +29,7 @@
 - [All Contributors](#all-contributors-)
 - [Inspiration & Credits](#inspiration--credits-)
 - [Star History](#star-history-)
-  - [Made with JavaScript](#made-with-javascript)
+  - [Made with JavaScript](#made-with-javascript-)
 
 ---
 
