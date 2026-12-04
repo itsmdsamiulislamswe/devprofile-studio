@@ -113,10 +113,6 @@ Thanks to everyone who contributes quotes, themes, and improvements to **GitHub 
 
 ---
 
-<!-- ### Made with JavaScript <img src="./assets/javascript-icon.svg" width="30" alt="JavaScript"> -->
-
-
-
 <div align="center">
 
 ### Made with JavaScript <img src="./assets/javascript-icon.svg" width="30" alt="JavaScript">
