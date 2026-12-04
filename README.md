@@ -26,7 +26,7 @@
 
 ---
 
-<h2>Contributing</h2>
+<h2>Contributing 🤝</h2>
 
 Please review our [contributing guidelines](./CONTRIBUTING.md) for details on reporting issues, code style standards, local development setup, and submitting pull requests.
 
@@ -64,75 +64,24 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
 
 
 
-Thanks to everyone who contributes quotes, themes, and improvements to **Github Random Dev Quote Api**!
+<!-- Thanks to everyone who contributes quotes, themes, and improvements to **GitHub Random Dev Quote Api**! -->
 
 ---
 
 
+---
 
-<h2>Inspiration & Credits💡</h2>
+<h2>Inspiration & Credits 💡</h2>
 
 - **Documentation & Layout Inspiration:** Inspired by the clear section structure and customization guide style of [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph), adapted and customized for **Github Random Dev Quote Api**.
 
+---
+
+<h2>Star History ⭐</h2>
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+---
 
 <h3 align="center">Made with JavaScript
     <img
