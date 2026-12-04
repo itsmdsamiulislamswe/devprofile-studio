@@ -93,11 +93,13 @@ Thanks to everyone who contributes quotes, themes, and improvements to **GitHub 
 
 ---
 
-<h3 align="center">Made with JavaScript
+### Made with JavaScript <img src="./assets/javascript-icon.svg" width="30">
+
+<!-- <h3 align="center">Made with JavaScript
     <img
         src="./assets/javascript-icon.svg"
         alt="TypeScript"
-        width="25"
+        width="30"
         style="vertical-align: middle;">
-</h3>
+</h3> -->
 
