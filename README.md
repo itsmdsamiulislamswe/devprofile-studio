@@ -21,28 +21,27 @@
 
 ---
 
-<h2>Table of Contents 📑</h2>
+## Table of Contents 📑
 
-- [Table of Contents](#table-of-contents)
-- [Contributing](#)
-- [Maintainer & Core Team](#)
-- [All Contributors](#)
-- [Inspiration & Credits](#)
-- [Star History](#)
-    - [Made with JavaScript](#made-with-javascript)
-
----
-
+- [Table of Contents](#table-of-contents-)
+- [Contributing](#contributing-)
+- [Maintainer & Core Team](#maintainer--core-team-)
+- [All Contributors](#all-contributors-)
+- [Inspiration & Credits](#inspiration--credits-)
+- [Star History](#star-history-)
+  - [Made with JavaScript](#made-with-javascript)
 
 ---
 
-<h2>Contributing 🤝</h2>
+
+---
+## Contributing 🤝
 
 Please review our [contributing guidelines](./CONTRIBUTING.md) for details on reporting issues, code style standards, local development setup, and submitting pull requests.
 
 ---
 
-<h2>Maintainer & Core Team 💻</h2>
+## Maintainer & Core Team 💻
 
 <table>
     <tr>
@@ -66,7 +65,7 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
 
 
 
-<h2>All Contributors 🧑‍💻</h2>
+## All Contributors 🧑‍💻
 
 
 
@@ -81,19 +80,19 @@ Thanks to everyone who contributes quotes, themes, and improvements to **GitHub 
 
 ---
 
-<h2>Inspiration & Credits 💡</h2>
+## Inspiration & Credits 💡
 
 - **Documentation & Layout Inspiration:** Inspired by the clear section structure and customization guide style of [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph), adapted and customized for **GitHub Random Dev Quote Api**.
 
 ---
 
-<h2>Star History ⭐</h2>
+## Star History ⭐
 
 
 
 ---
 
-### Made with JavaScript <img src="./assets/javascript-icon.svg" width="30">
+### Made with JavaScript <img src="./assets/javascript-icon.svg" width="30" alt="JavaScript">
 
 <!-- <h3 align="center">Made with JavaScript
     <img
@@ -102,4 +101,3 @@ Thanks to everyone who contributes quotes, themes, and improvements to **GitHub 
         width="30"
         style="vertical-align: middle;">
 </h3> -->
-
