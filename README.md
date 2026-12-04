@@ -65,7 +65,7 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
 
 
 
-## All Contributors 🧑‍💻
+## All Contributors 👥
 
 
 
