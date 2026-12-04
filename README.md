@@ -115,7 +115,7 @@ Thanks to everyone who contributes quotes, themes, and improvements to **GitHub 
 
 <div align="center">
 
-### Made with JavaScript <img src="./assets/javascript-icon.svg" width="30" alt="JavaScript">
+## Made with JavaScript <img src="./assets/javascript-icon.svg" width="30" alt="JavaScript">
 
 </div>
 
