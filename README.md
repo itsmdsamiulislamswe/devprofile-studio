@@ -1,22 +1,22 @@
 <div align="center">
   <img src="./assets/logo.svg" alt="Github Random Dev Quote Api logo" width="110" height="110" />
-  <h1>Github Random Dev Quote Api</h1>
+  <h1>Github Random Dev Quote</h1>
   <p>A dynamically generated SVG developer quote card API for your GitHub Profile README.</p>
 
-  <!-- <p>
-    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api/stargazers">
-      <img src="https://img.shields.io/github/stars/itsmdsamiulislamswe/github-random-dev-quote-api?style=flat-square&color=22c55e" alt="GitHub Stars" />
+  <p>
+    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/stargazers">
+      <img src="https://img.shields.io/github/stars/itsmdsamiulislamswe/github-random-dev-quote?style=flat-square&color=22c55e" alt="GitHub Stars" />
     </a>
-    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api/network/members">
-      <img src="https://img.shields.io/github/forks/itsmdsamiulislamswe/github-random-dev-quote-api?style=flat-square&color=3b82f6" alt="GitHub Forks" />
+    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/network/members">
+      <img src="https://img.shields.io/github/forks/itsmdsamiulislamswe/github-random-dev-quote?style=flat-square&color=3b82f6" alt="GitHub Forks" />
     </a>
-    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api/issues">
-      <img src="https://img.shields.io/github/issues/itsmdsamiulislamswe/github-random-dev-quote-api?style=flat-square&color=22c55e" alt="GitHub Issues" />
+    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/issues">
+      <img src="https://img.shields.io/github/issues/itsmdsamiulislamswe/github-random-dev-quote?style=flat-square&color=22c55e" alt="GitHub Issues" />
     </a>
     <a href="./LICENSE">
-      <img src="https://img.shields.io/github/license/itsmdsamiulislamswe/github-random-dev-quote-api?style=flat-square&color=3b82f6" alt="License" />
+      <img src="https://img.shields.io/github/license/itsmdsamiulislamswe/github-random-dev-quote?style=flat-square&color=3b82f6" alt="License" />
     </a>
-  </p> -->
+  </p>
 </div>
 
 ## Table of Contents 📑
@@ -73,7 +73,7 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
             <a href="#Ideas & Planning" title="Ideas & Planning">💡</a>
             <a href="#Documentation" title="Documentation">📝</a>
             <a href="#Testing & Deployment" title="Testing & Deployment">🚀</a>
-            <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api/commits/main/?author=itsmdsamiulislamswe" title="Coding">💻</a>
+            <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/commits/main/?author=itsmdsamiulislamswe" title="Coding">💻</a>
             <!-- <a href="#Code Review & PR Merging" title="Code Review & PR Merging">🔀</a> -->
         </td>
     </tr>
@@ -86,7 +86,7 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
 
 
 
-Thanks to everyone who contributes quotes, themes, and improvements to **GitHub Random Dev Quote Api**!
+Thanks to everyone who contributes quotes, themes, and improvements to **GitHub Random Dev Quote**!
 
 ## Inspiration & Credits 💡
 
@@ -96,7 +96,7 @@ Thanks to everyone who contributes quotes, themes, and improvements to **GitHub 
 
 ## Star History ⭐
 
-![Star Chart](https://shieldcn.dev/chart/github/stars/itsmdsamiulislamswe/github-random-dev-quote-api.svg?bg=transparent&border=false&logo=false&title=Github+Random+Dev+Quote+Api)
+![Star Chart](https://shieldcn.dev/chart/github/stars/itsmdsamiulislamswe/github-random-dev-quote.svg?bg=transparent&border=false&logo=false&title=Github+Random+Dev+Quote)
 
 <br />
 
