@@ -19,8 +19,6 @@
   </p> -->
 </div>
 
----
-
 ## Table of Contents 📑
 
 - [Table of Contents](#table-of-contents-)
@@ -35,32 +33,30 @@
 - [Star History](#star-history-)
 - [Made with JavaScript](#made-with-javascript-)
 
----
-
 ## How To Use ▶️
 
----
+
 
 ## Use Themes 🌗
 
----
+
 
 ## Customization ⚙️
 
----
+
 
 ## Deploy on your own Vercel instance ▲
 
 <details>
 <summary><b>Follow this step-by-step guide to deploy the project using the Vercel web dashboard.</b></summary>
+
+
+
 </details>
 
----
 ## Contributing 🤝
 
 Please review our [contributing guidelines](./CONTRIBUTING.md) for details on reporting issues, code style standards, local development setup, and submitting pull requests.
-
----
 
 ## Maintainer & Core Team 💻
 
@@ -90,16 +86,7 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
 
 
 
----
-
-
-
 Thanks to everyone who contributes quotes, themes, and improvements to **GitHub Random Dev Quote Api**!
-
----
-
-
----
 
 ## Inspiration & Credits 💡
 
