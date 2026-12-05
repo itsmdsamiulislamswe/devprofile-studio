@@ -1,1 +1,87 @@
-.vercel
+# ==========================================
+# Dependencies
+# ==========================================
+# Vercel installs dependencies from package.json and lockfiles during build
+node_modules/
+.pnp/
+.pnp.*
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+# Prevent accidental commits of local or production secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Keep example/template files tracked for contributors
+!.env.example
+!.env.template
+
+# ==========================================
+# Deployment, Build & Cache Outputs
+# ==========================================
+# Vercel CLI local directory and generated build/cache artifacts
+.vercel/
+.next/
+out/
+dist/
+build/
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# ==========================================
+# Logs, Diagnostics & Test Coverage
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+coverage/
+*.lcov
+
+# ==========================================
+# Operating System & Editor / IDE Files
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Editors & IDEs
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+*.temp
+
+
+
+
+
+
+
+# ==========================================
+.github/
+api/
+data/
+utils/
+scripts/
+# ==========================================

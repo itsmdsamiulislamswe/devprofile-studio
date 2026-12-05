@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/logo.svg" alt="Github Random Dev Quote logo" width="110" height="110" />
+  <img src="./public/assets/logo.svg" alt="Github Random Dev Quote logo" width="110" height="110" />
   <h1>Github Random Dev Quote</h1>
   <p>A dynamically generated SVG developer quote card API for your GitHub Profile README.</p>
 

@@ -10,7 +10,7 @@ We love your input! We want to make contributing to **GitHub Random Dev Quote** 
 
 ## Before you contribute
 
-Our goal is to **keep it simple, fast, and lightweight**. Unlike complex APIs, **GitHub Random Dev Quote Api requires no GitHub API tokens, database keys, or `.env` configuration** to run locally.
+Our goal is to **keep it simple, fast, and lightweight**. Unlike complex APIs, **GitHub Random Dev Quote requires no GitHub API tokens, database keys, or `.env` configuration** to run locally.
 
 Please review the project structure below, so you know where everything lives before making changes.
 
