@@ -3,7 +3,7 @@
   <h1>Github Random Dev Quote</h1>
   <p>A dynamically generated SVG developer quote card API for your GitHub Profile README.</p>
 
-  <p>
+  <!-- <p>
     <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/stargazers">
       <img src="https://www.shieldcn.dev/github/stars/itsmdsamiulislamswe/github-random-dev-quote.svg?variant=secondary&amp;size=sm&amp;mode=dark" alt="GitHub Stars" />
     </a>
@@ -16,7 +16,7 @@
     <a href="./LICENSE">
       <img src="https://www.shieldcn.dev/github/license/itsmdsamiulislamswe/github-random-dev-quote.svg?variant=ghost&amp;size=sm&amp;mode=dark" alt="License" />
     </a>
-  </p>
+  </p> -->
 </div>
 
 ## Table of Contents 📑
