@@ -93,7 +93,6 @@ Thanks to everyone who contributes quotes, themes, and improvements to **GitHub 
 - **Documentation & Layout Inspiration:** Inspired by the clear section structure and customization guide style of [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph), adapted and customized for **GitHub Random Dev Quote**.
 
 
-
 ## Star History ⭐
 
 [![Star History Chart](https://shieldcn.dev/chart/github/stars/itsmdsamiulislamswe/github-random-dev-quote.svg?bg=transparent&border=false&logo=false&title=Github+Random+Dev+Quote)](https://shieldcn.dev/)
