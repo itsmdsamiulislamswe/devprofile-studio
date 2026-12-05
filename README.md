@@ -2,21 +2,6 @@
   <img src="./public/assets/logo.svg" alt="Github Random Dev Quote logo" width="110" height="110" />
   <h1>Github Random Dev Quote</h1>
   <p>A dynamically generated SVG developer quote card API for your GitHub Profile README.</p>
-
-  <p>
-    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/stargazers">
-      <img src="https://www.shieldcn.dev/github/stars/itsmdsamiulislamswe/github-random-dev-quote.svg?variant=secondary&amp;size=sm&amp;mode=dark" alt="GitHub Stars" />
-    </a>
-    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/network/members">
-      <img src="https://www.shieldcn.dev/github/forks/itsmdsamiulislamswe/github-random-dev-quote.svg?variant=secondary&amp;size=sm&amp;mode=dark" alt="GitHub Forks" />
-    </a>
-    <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/issues">
-      <img src="https://www.shieldcn.dev/github/open-issues/itsmdsamiulislamswe/github-random-dev-quote.svg?variant=secondary&amp;size=sm&amp;mode=dark" alt="GitHub Open Issues" />
-    </a>
-    <a href="./LICENSE">
-      <img src="https://www.shieldcn.dev/github/license/itsmdsamiulislamswe/github-random-dev-quote.svg?variant=ghost&amp;size=sm&amp;mode=dark" alt="License" />
-    </a>
-  </p>
 </div>
 
 ## Table of Contents 📑
@@ -101,7 +86,7 @@ Thanks to everyone who contributes quotes, themes, and improvements to **GitHub 
 
 <div align="center">
 
-## Made with JavaScript <img src="./assets/javascript-icon.svg" width="20" alt="JavaScript">
+## Made with JavaScript <img src="./public/assets/javascript-icon.svg" width="20" alt="JavaScript">
 
 </div>
 
