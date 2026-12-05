@@ -50,7 +50,7 @@ Please review the project structure below, so you know where everything lives be
    npx vercel dev
    ```
 
-   *(Note: **GitHub Random Dev Quote Api** requires no GitHub personal access token or `.env` file to run locally.)*
+   *(Note: **GitHub Random Dev Quote** requires no GitHub personal access token or `.env` file to run locally.)*
 
    Open `http://localhost:3000` in your browser to preview the customizer website, or visit `http://localhost:3000/api/quote` (with query parameters like `?theme=pulse` or `?bg=0d1117&accent=22c55e`) to inspect the dynamic SVG quote card.
 
@@ -125,6 +125,7 @@ Please review the project structure below, so you know where everything lives be
 ├── index.html                         # Landing page & live hex/theme customizer
 ├── styles.css                         # Dark theme (#0d1117) & emerald/cyan accent styles
 ├── script.js                          # Live preview updater & Markdown/HTML copy logic
+├── package-lock.json                  # Fixed version lock for established packages
 ├── package.json                       # Project dependencies & scripts
 ├── README.md                          # Main documentation & usage examples
 └── vercel.json                        # Vercel routing & cache header configuration

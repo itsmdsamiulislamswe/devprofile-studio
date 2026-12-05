@@ -5,16 +5,16 @@
 
   <p>
     <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/stargazers">
-      <img src="https://img.shields.io/github/stars/itsmdsamiulislamswe/github-random-dev-quote?style=flat-square&color=22c55e" alt="GitHub Stars" />
+      <img src="https://www.shieldcn.dev/github/stars/itsmdsamiulislamswe/github-random-dev-quote.svg?variant=secondary&amp;size=sm&amp;mode=dark" alt="GitHub Stars" />
     </a>
     <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/network/members">
-      <img src="https://img.shields.io/github/forks/itsmdsamiulislamswe/github-random-dev-quote?style=flat-square&color=3b82f6" alt="GitHub Forks" />
+      <img src="https://www.shieldcn.dev/github/forks/itsmdsamiulislamswe/github-random-dev-quote.svg?variant=secondary&amp;size=sm&amp;mode=dark" alt="GitHub Forks" />
     </a>
     <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/issues">
-      <img src="https://img.shields.io/github/issues/itsmdsamiulislamswe/github-random-dev-quote?style=flat-square&color=22c55e" alt="GitHub Issues" />
+      <img src="https://www.shieldcn.dev/github/open-issues/itsmdsamiulislamswe/github-random-dev-quote.svg?variant=secondary&amp;size=sm&amp;mode=dark" alt="GitHub Open Issues" />
     </a>
     <a href="./LICENSE">
-      <img src="https://img.shields.io/github/license/itsmdsamiulislamswe/github-random-dev-quote?style=flat-square&color=3b82f6" alt="License" />
+      <img src="https://www.shieldcn.dev/github/license/itsmdsamiulislamswe/github-random-dev-quote.svg?variant=ghost&amp;size=sm&amp;mode=dark" alt="License" />
     </a>
   </p>
 </div>
