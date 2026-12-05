@@ -1,6 +1,6 @@
-# Contributing to GitHub Random Dev Quote Api
+# Contributing to GitHub Random Dev Quote
 
-We love your input! We want to make contributing to **GitHub Random Dev Quote Api** as easy, welcoming, and transparent as possible—whether it's:
+We love your input! We want to make contributing to **GitHub Random Dev Quote** as easy, welcoming, and transparent as possible—whether it's:
 
 - Adding a new inspiring, humorous, or classic developer quote
 - Reporting a bug or SVG rendering issue
@@ -152,4 +152,4 @@ We use [GitHub Issues](../../issues) to track bugs and feature requests. Great b
 
 ## License
 
-By contributing to **GitHub Random Dev Quote Api**, you agree that your contributions will be licensed under the project's [MIT License](./LICENSE).
+By contributing to **GitHub Random Dev Quote**, you agree that your contributions will be licensed under the project's [MIT License](./LICENSE).
