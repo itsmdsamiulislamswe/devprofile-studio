@@ -80,7 +80,7 @@ Thanks to everyone who contributes quotes, themes, and improvements to **DevProf
 
 ## Star History ⭐
 
-[![Star History Chart](https://shieldcn.dev/chart/github/stars/itsmdsamiulislamswe/d evprofile-studio.svg?bg=transparent&border=false&logo=false&title=DevProfile+Studio)](https://shieldcn.dev/)
+[![Star History Chart](https://shieldcn.dev/chart/github/stars/itsmdsamiulislamswe/devprofile-studio.svg?bg=transparent&border=false&logo=false&title=DevProfile+Studio)](https://shieldcn.dev/)
 
 <br />
 
