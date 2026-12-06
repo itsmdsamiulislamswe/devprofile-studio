@@ -1,6 +1,6 @@
 # Contributing to GitHub Random Dev Quote
 
-We love your input! We want to make contributing to **GitHub Random Dev Quote** as easy, welcoming, and transparent as possible—whether it's:
+We love your input! We want to make contributing to **DevProfile Studio** as easy, welcoming, and transparent as possible—whether it's:
 
 - Adding a new inspiring, humorous, or classic developer quote
 - Reporting a bug or SVG rendering issue
@@ -10,7 +10,7 @@ We love your input! We want to make contributing to **GitHub Random Dev Quote** 
 
 ## Before you contribute
 
-Our goal is to **keep it simple, fast, and lightweight**. Unlike complex APIs, **GitHub Random Dev Quote requires no GitHub API tokens, database keys, or `.env` configuration** to run locally.
+Our goal is to **keep it simple, fast, and lightweight**. Unlike complex APIs, **DevProfile Studio requires no GitHub API tokens, database keys, or `.env` configuration** to run locally.
 
 Please review the project structure below, so you know where everything lives before making changes.
 
@@ -19,11 +19,11 @@ Please review the project structure below, so you know where everything lives be
 1. First up, you need to fork (make a copy of) this repository to your GitHub account.
 
 2. Clone (download) your fork to your local machine (choose **HTTPS** or **SSH**):
- - Using HTTPS To git clone (replace <your-username><your-repository-name> with your GitHub username & GitHub Repository name)
+ - Using HTTPS To git clone (replace <your-username>/<your-repository-name> with your GitHub username & GitHub Repository name)
    ```bash
    https://github.com/your-username/your-repository-name.git
    ```
- - Or using SSH To git clone (replace <your-username><your-repository-name> with your GitHub username & GitHub Repository name)
+ - Or using SSH To git clone (replace <your-username>/<your-repository-name> with your GitHub username & GitHub Repository name)
    ```bash
    git@github.com:your-username/your-repository-name.git
    ```
@@ -31,7 +31,7 @@ Please review the project structure below, so you know where everything lives be
 3. Set your upstream remote so you can sync your local clone with the original repository (to get the latest updates):
 
    ```bash
-   git remote add upstream https://github.com/itsmdsamiulislamswe/github-random-dev-quote-api.git
+   git remote add upstream https://github.com/itsmdsamiulislamswe/devprofile-studio.git
    git pull upstream main
    ```
 
@@ -50,7 +50,7 @@ Please review the project structure below, so you know where everything lives be
    npx vercel dev
    ```
 
-   *(Note: **GitHub Random Dev Quote** requires no GitHub personal access token or `.env` file to run locally.)*
+   *(Note: **DevProfile Studio** requires no GitHub personal access token or `.env` file to run locally.)*
 
    Open `http://localhost:3000` in your browser to preview the customizer website, or visit `http://localhost:3000/api/quote` (with query parameters like `?theme=pulse` or `?bg=0d1117&accent=22c55e`) to inspect the dynamic SVG quote card.
 
@@ -153,4 +153,4 @@ We use [GitHub Issues](../../issues) to track bugs and feature requests. Great b
 
 ## License
 
-By contributing to **GitHub Random Dev Quote**, you agree that your contributions will be licensed under the project's [MIT License](./LICENSE).
+By contributing to **DevProfile Studio**, you agree that your contributions will be licensed under the project's [MIT License](./LICENSE).

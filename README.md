@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="./public/assets/logo.svg" alt="Github Random Dev Quote logo" width="110" height="110" />
-  <h1>Github Random Dev Quote</h1>
+  <img src="./public/assets/logo.svg" alt="DevProfile Studio logo" width="110" height="110" />
+  <h1>DevProfile Studio</h1>
   <p>A dynamically generated SVG developer quote card API for your GitHub Profile README.</p>
 </div>
 
@@ -71,16 +71,16 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
 
 
 
-Thanks to everyone who contributes quotes, themes, and improvements to **GitHub Random Dev Quote**!
+Thanks to everyone who contributes quotes, themes, and improvements to **DevProfile Studio**!
 
 ## Inspiration & Credits 💡
 
-- **Documentation & Layout Inspiration:** Inspired by the clear section structure and customization guide style of [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph), adapted and customized for **GitHub Random Dev Quote**.
+- **Documentation & Layout Inspiration:** Inspired by the clear section structure and customization guide style of [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph), adapted and customized for **DevProfile Studio**.
 
 
 ## Star History ⭐
 
-[![Star History Chart](https://shieldcn.dev/chart/github/stars/itsmdsamiulislamswe/github-random-dev-quote.svg?bg=transparent&border=false&logo=false&title=Github+Random+Dev+Quote)](https://shieldcn.dev/)
+[![Star History Chart](https://shieldcn.dev/chart/github/stars/itsmdsamiulislamswe/d evprofile-studio.svg?bg=transparent&border=false&logo=false&title=DevProfile+Studio)](https://shieldcn.dev/)
 
 <br />
 
