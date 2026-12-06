@@ -93,7 +93,7 @@ Please review the project structure below, so you know where everything lives be
 
 ### Folder Structure
 
-```
+```bash
 
 ├── ...
 ├── .github/
