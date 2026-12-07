@@ -27,7 +27,6 @@ Please review the project structure below, so you know where everything lives be
    ```bash
    git@github.com:your-username/your-repository-name.git
    ```
-   ''
 
 3. Set your upstream remote so you can sync your local clone with the original repository (to get the latest updates):
 
