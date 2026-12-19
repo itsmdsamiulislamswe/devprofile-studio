@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./public/assets/logo.svg" alt="DevProfile Studio logo" width="110" height="110" />
+  <img src="./public/android-chrome-512x512.png" alt="DevProfile Studio logo" width="110" height="110" />
   <h1>DevProfile Studio</h1>
   <p>A dynamically generated SVG developer quote card API for your GitHub Profile README.</p>
 </div>
