@@ -43,7 +43,7 @@
 
 Please review our [contributing guidelines](./CONTRIBUTING.md) for details on reporting issues, code style standards, local development setup, and submitting pull requests.
 
-## Maintainer & Core Team 💻
+<!-- ## Maintainer & Core Team 💻
 
 <table>
     <tr>
@@ -59,11 +59,13 @@ Please review our [contributing guidelines](./CONTRIBUTING.md) for details on re
             <a href="#Documentation" title="Documentation">📝</a>
             <a href="#Testing & Deployment" title="Testing & Deployment">🚀</a>
             <a href="https://github.com/itsmdsamiulislamswe/github-random-dev-quote/commits/main/?author=itsmdsamiulislamswe" title="Coding">💻</a>
-            <!-- <a href="#Code Review & PR Merging" title="Code Review & PR Merging">🔀</a> -->
         </td>
     </tr>
-</table>
+</table> -->
 
+
+
+<!-- <a href="#Code Review & PR Merging" title="Code Review & PR Merging">🔀</a> -->
 
 
 
