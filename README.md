@@ -80,9 +80,9 @@ Thanks to everyone who contributes quotes, themes, and improvements to **DevProf
 - **Documentation & Layout Inspiration:** Inspired by the clear section structure and customization guide style of [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph), adapted and customized for **DevProfile Studio**.
 
 
-## Star History ⭐
+<!-- ## Star History ⭐
 
-[![Star History Chart](https://shieldcn.dev/chart/github/stars/itsmdsamiulislamswe/devprofile-studio.svg?bg=transparent&border=false&logo=false&title=DevProfile+Studio)](https://shieldcn.dev/)
+[![Star History Chart](https://shieldcn.dev/chart/github/stars/itsmdsamiulislamswe/devprofile-studio.svg?bg=transparent&border=false&logo=false&title=DevProfile+Studio)](https://shieldcn.dev/) -->
 
 <br />
 
